@@ -1,4 +1,4 @@
-name: Deploy Frontwork Showcase Website
+name: Deploy Orthese Design Showcase Website
 
 on:
   push:

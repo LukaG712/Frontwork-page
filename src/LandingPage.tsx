@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { OrtheseBrandMark } from './components/OrtheseBrandMark'
 import { StudioElementRenderer } from './studio/StudioElementRenderer'
 
 type LandingPageProps = {
@@ -14,7 +15,7 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
 
   async function copySkillCommand() {
     try {
-      await navigator.clipboard.writeText('npx skills add LukaG712/Frontwork')
+      await navigator.clipboard.writeText('npx skills add LukaG712/OrtheseDesign')
       setCopiedSkill(true)
       window.setTimeout(() => setCopiedSkill(false), 1800)
     } catch {
@@ -29,9 +30,9 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
         <div className="lin-container lin-nav-inner">
           <a href="#top" className="lin-brand">
             <span className="lin-brand-icon" aria-hidden="true">
-              <img src="./mascot-face.png" alt="" />
+              <OrtheseBrandMark size={16} />
             </span>
-            <span>Frontwork</span>
+            <span>Orthese Design</span>
           </a>
 
           <nav className="lin-nav-links" aria-label="Primary">
@@ -49,7 +50,7 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
             </button>
             <a
               className="lin-btn lin-btn-sm lin-btn-primary"
-              href="https://github.com/LukaG712/Frontwork/releases/latest"
+              href="https://github.com/LukaG712/OrtheseDesign/releases/latest"
               target="_blank"
               rel="noreferrer"
             >
@@ -65,7 +66,7 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
           <div className="lin-hero-top">
             <button type="button" className="lin-pill-link" onClick={onOpenComponents}>
               <span className="lin-pill-badge">New</span>
-              <span>Frontwork Studio Kit v1.2 — 93 components</span>
+              <span>Orthese Design Studio Kit v2.0 — 93 components</span>
               <span aria-hidden="true">→</span>
             </button>
 
@@ -78,11 +79,11 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
             <div className="lin-hero-cta">
               <a
                 className="lin-btn lin-btn-primary"
-                href="https://github.com/LukaG712/Frontwork/releases/latest"
+                href="https://github.com/LukaG712/OrtheseDesign/releases/latest"
                 target="_blank"
                 rel="noreferrer"
               >
-                Download Frontwork ↗
+                Download Orthese Design ↗
               </a>
               <button type="button" className="lin-btn lin-btn-secondary" onClick={onOpenComponents}>
                 Browse Components →
@@ -91,14 +92,14 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
           </div>
 
           {/* Elevated Desktop Workspace Window */}
-          <div id="canvas" className="lin-showcase-wrap" aria-label="Frontwork Studio Workspace Preview">
+          <div id="canvas" className="lin-showcase-wrap" aria-label="Orthese Design Studio Workspace Preview">
             <div className="lin-window-bar">
               <div className="lin-traffic-lights" aria-hidden="true">
                 <span />
                 <span />
                 <span />
               </div>
-              <span>Frontwork — Analytics Workspace · main</span>
+              <span>Orthese Design — Analytics Workspace · main</span>
               <span style={{ fontFamily: 'var(--sk-font-mono)', fontSize: 11 }}>100% · Local</span>
             </div>
 
@@ -333,7 +334,7 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
           <div className="lin-section-intro">
             <h2>AI and MCP automations.</h2>
             <p>
-              Connect Claude, Codex, or Cursor directly to your open canvas over MCP — or install the Frontwork agent skill in a single command.
+              Connect Claude, Codex, or Cursor directly to your open canvas over MCP — or install the Orthese Design agent skill in a single command.
             </p>
           </div>
 
@@ -351,14 +352,14 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
 
             <div className="lin-agent-card" style={{ justifyContent: 'space-between' }}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                <span className="lin-fig-label">FRONTWORK SKILL &amp; MCP</span>
+                <span className="lin-fig-label">ORTHESE DESIGN SKILL &amp; MCP</span>
                 <h3 style={{ margin: 0, fontSize: 18, fontWeight: 500 }}>Install the official agent skill</h3>
                 <p style={{ margin: 0, fontSize: 13.5, color: '#8a8f98', lineHeight: 1.55 }}>
-                  Give your coding agent full awareness of Frontwork&apos;s canvas schema, Studio Kit primitives, and live Tailwind codegen.
+                  Give your coding agent full awareness of Orthese Design&apos;s canvas schema, Studio Kit primitives, and live Tailwind codegen.
                 </p>
               </div>
               <div className="lin-cli-box">
-                <code>npx skills add LukaG712/Frontwork</code>
+                <code>npx skills add LukaG712/OrtheseDesign</code>
                 <button type="button" className="lin-btn lin-btn-sm lin-btn-secondary" onClick={() => void copySkillCommand()}>
                   {copiedSkill ? 'Copied ✓' : 'Copy'}
                 </button>
@@ -381,11 +382,11 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
             </button>
             <a
               className="lin-btn lin-btn-primary"
-              href="https://github.com/LukaG712/Frontwork/releases/latest"
+              href="https://github.com/LukaG712/OrtheseDesign/releases/latest"
               target="_blank"
               rel="noreferrer"
             >
-              Download Frontwork ↗
+              Download Orthese Design ↗
             </a>
           </div>
         </div>
@@ -396,16 +397,16 @@ export function LandingPage({ onOpenComponents }: LandingPageProps) {
         <div className="lin-container lin-footer-inner">
           <div className="lin-brand" style={{ fontSize: 13, color: '#8a8f98' }}>
             <span className="lin-brand-icon" aria-hidden="true" style={{ width: 20, height: 20 }}>
-              <img src="./mascot-face.png" alt="" />
+              <OrtheseBrandMark size={13} />
             </span>
-            <span>Frontwork Studio · Local-first visual design &amp; live code editor</span>
+            <span>Orthese Design Studio · Local-first visual design &amp; live code editor</span>
           </div>
           <div className="lin-footer-links">
             <button type="button" className="lin-nav-link" onClick={onOpenComponents}>
               Components
             </button>
-            <a href="https://github.com/LukaG712/Frontwork" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="https://github.com/LukaG712/Frontwork/releases/latest" target="_blank" rel="noreferrer">Releases</a>
+            <a href="https://github.com/LukaG712/OrtheseDesign" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://github.com/LukaG712/OrtheseDesign/releases/latest" target="_blank" rel="noreferrer">Releases</a>
           </div>
         </div>
       </footer>

@@ -1,5 +1,5 @@
 /* ============================================================================
- * Frontwork Components Registry — BoardUI /components Catalog Design
+ * Orthese Design Components Registry — BoardUI /components Catalog Design
  * Supports both Obsidian Dark (default) and crisp Light mode via [data-theme].
  * ============================================================================ */
 
@@ -132,18 +132,17 @@ input {
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  background: #16161c;
-  border: 1px solid var(--border);
+  background: linear-gradient(145deg, #161d2e, #0c0e14);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  color: #60a5fa;
   overflow: hidden;
   display: grid;
   place-items: center;
   flex-shrink: 0;
 }
 
-.bui-brand-mark img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.bui-brand-mark svg {
+  display: block;
 }
 
 .bui-brand-name {
