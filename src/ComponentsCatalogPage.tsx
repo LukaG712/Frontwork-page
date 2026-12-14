@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { OrtheseBrandMark } from './components/OrtheseBrandMark'
 import { isExternalLibraryItem } from './studio/ExternalLibraryRenderer'
 import { resolveStudioComponent } from './studio/studioCatalog'
 import { StudioElementRenderer } from './studio/StudioElementRenderer'
@@ -54,7 +55,7 @@ type RegistryEntry = {
   url: string
 }
 
-const RAW_BASE = 'https://raw.githubusercontent.com/LukaG712/Frontwork/main/kits'
+const RAW_BASE = 'https://raw.githubusercontent.com/LukaG712/OrtheseDesign/main/kits'
 
 const SECTION_BLURBS: Record<string, string> = {
   Foundations: 'Typography scale and semantic surface tokens',
@@ -224,9 +225,9 @@ export function ComponentsCatalogPage({ onNavigateHome }: ComponentsCatalogPageP
               style={{ background: 'transparent', border: 0, padding: 0, cursor: 'pointer' }}
             >
               <span className="bui-brand-mark" aria-hidden="true">
-                <img src="./mascot-face.png" alt="" />
+                <OrtheseBrandMark size={18} />
               </span>
-              <span className="bui-brand-name">Frontwork</span>
+              <span className="bui-brand-name">Orthese Design</span>
             </button>
             {activePack && <span className="bui-ver-badge">v{activePack.version}</span>}
           </div>
@@ -302,10 +303,10 @@ export function ComponentsCatalogPage({ onNavigateHome }: ComponentsCatalogPageP
           </div>
 
           <div className="bui-footer-links">
-            <a href="https://github.com/LukaG712/Frontwork" target="_blank" rel="noreferrer">
+            <a href="https://github.com/LukaG712/OrtheseDesign" target="_blank" rel="noreferrer">
               GitHub ↗
             </a>
-            <a href="https://github.com/LukaG712/Frontwork/releases/latest" target="_blank" rel="noreferrer">
+            <a href="https://github.com/LukaG712/OrtheseDesign/releases/latest" target="_blank" rel="noreferrer">
               Desktop App ↗
             </a>
           </div>
@@ -322,7 +323,7 @@ export function ComponentsCatalogPage({ onNavigateHome }: ComponentsCatalogPageP
                 onClick={onNavigateHome}
                 style={{ background: 'transparent', border: 0, padding: 0, color: 'inherit', font: 'inherit', cursor: 'pointer' }}
               >
-                Frontwork
+                Orthese Design
               </button>
               <span className="bui-breadcrumb-sep">/</span>
               <span>Components</span>
@@ -377,11 +378,11 @@ export function ComponentsCatalogPage({ onNavigateHome }: ComponentsCatalogPageP
 
                 <a
                   className="sk-btn sk-btn-primary sk-btn-sm"
-                  href="https://github.com/LukaG712/Frontwork/releases/latest"
+                  href="https://github.com/LukaG712/OrtheseDesign/releases/latest"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Open in Frontwork ↗
+                  Open in Orthese Design ↗
                 </a>
               </div>
             </div>
