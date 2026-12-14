@@ -90,7 +90,6 @@ type ComponentsCatalogPageProps = {
 }
 
 export function ComponentsCatalogPage({ onNavigateHome }: ComponentsCatalogPageProps) {
-  const [theme, setTheme] = useState<'dark' | 'light'>('dark')
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
   const [kits, setKits] = useState<RegistryEntry[]>([])
   const [activeKitId, setActiveKitId] = useState<string>('')
@@ -102,8 +101,9 @@ export function ComponentsCatalogPage({ onNavigateHome }: ComponentsCatalogPageP
   const [copiedJson, setCopiedJson] = useState(false)
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme)
-  }, [theme])
+    document.documentElement.setAttribute('data-theme', 'dark')
+    document.documentElement.classList.add('dark')
+  }, [])
 
   useEffect(() => {
     void fetchJsonWithFallback<{ kits: RegistryEntry[] }>('./kits/registry.json', `${RAW_BASE}/registry.json`)
@@ -285,23 +285,6 @@ export function ComponentsCatalogPage({ onNavigateHome }: ComponentsCatalogPageP
         </div>
 
         <div className="bui-sidebar-footer">
-          <div className="bui-theme-toggle" role="group" aria-label="Color theme">
-            <button
-              type="button"
-              className={`bui-theme-btn${theme === 'light' ? ' is-active' : ''}`}
-              onClick={() => setTheme('light')}
-            >
-              Light
-            </button>
-            <button
-              type="button"
-              className={`bui-theme-btn${theme === 'dark' ? ' is-active' : ''}`}
-              onClick={() => setTheme('dark')}
-            >
-              Dark
-            </button>
-          </div>
-
           <div className="bui-footer-links">
             <a href="https://github.com/LukaG712/OrtheseDesign" target="_blank" rel="noreferrer">
               GitHub ↗
