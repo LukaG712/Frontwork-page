@@ -1,38 +1,11 @@
 /* ============================================================================
  * Orthese Design Components Registry — BoardUI /components Catalog Design
- * Supports both Obsidian Dark (default) and crisp Light mode via [data-theme].
+ * Obsidian Dark mode only.
  * ============================================================================ */
 
-:root {
-  --page-bg: #ffffff;
-  --sidebar-bg: #ffffff;
-  --surface: #ffffff;
-  --surface-2: #f7f7f7;
-  --surface-3: #ebebeb;
-  --border: #e5e5e5;
-  --border-subtle: #ebebeb;
-  --border-hover: #d4d4d4;
-  --text-primary: #0a0a0a;
-  --text-secondary: #737373;
-  --text-tertiary: #a3a3a3;
-  --accent-400: #3392ff;
-  --accent-500: #2b7fff;
-  --accent-soft: #eff6ff;
-  --accent-soft-text: #155dfc;
-  --card-border: #e5e5e5;
-  --card-hover-ring: #d4d4d4;
-  --card-fade-to: #ffffff;
-  --sidebar-shadow:
-    0 1px 0 0 rgba(0, 0, 0, 0.02),
-    0 1px 12px 0 rgba(0, 0, 0, 0.06),
-    0 0 1px 0 rgba(0, 0, 0, 0.24);
-  --nav-selected-bg: linear-gradient(180deg, #3392ff 0%, #2b7fff 100%);
-  --nav-selected-shadow:
-    0 0 0 1px #2b7fff,
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.26);
-}
-
+:root,
 :root[data-theme='dark'] {
+  color-scheme: dark;
   --page-bg: #121212;
   --sidebar-bg: #17171a;
   --surface: #1e1e22;
@@ -44,6 +17,8 @@
   --text-primary: #fafafa;
   --text-secondary: #a1a1aa;
   --text-tertiary: #71717a;
+  --accent-400: #3392ff;
+  --accent-500: #2b7fff;
   --accent-soft: rgba(30, 58, 138, 0.45);
   --accent-soft-text: #60a5fa;
   --card-border: rgba(255, 255, 255, 0.08);
@@ -53,6 +28,10 @@
     0 1px 0 0 rgba(0, 0, 0, 0.14),
     0 1px 14px 0 rgba(0, 0, 0, 0.28),
     0 0 1px 0 rgba(255, 255, 255, 0.08);
+  --nav-selected-bg: linear-gradient(180deg, #3392ff 0%, #2b7fff 100%);
+  --nav-selected-shadow:
+    0 0 0 1px #2b7fff,
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.26);
 }
 
 * {
@@ -278,38 +257,6 @@ input {
   gap: 8px;
   padding-top: 10px;
   border-top: 1px solid var(--border-subtle);
-}
-
-.bui-theme-toggle {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3px;
-  padding: 3px;
-  border-radius: 10px;
-  background: var(--surface-2);
-  border: 1px solid var(--border-subtle);
-}
-
-.bui-theme-btn {
-  height: 28px;
-  border: 0;
-  border-radius: 7px;
-  background: transparent;
-  color: var(--text-secondary);
-  font-size: 12px;
-  font-weight: 500;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  transition: background-color 140ms ease, color 140ms ease;
-}
-
-.bui-theme-btn.is-active {
-  background: var(--surface-3);
-  color: var(--text-primary);
-  font-weight: 600;
 }
 
 .bui-footer-links {
